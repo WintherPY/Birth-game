@@ -51,7 +51,7 @@ def draw_controls(screen: pygame.Surface, font: pygame.font.Font) -> None:
     lines = ["WASD – Move", "LMB / Space – Attack", "Esc – Quit"]
     for i, text in enumerate(lines):
         surf = font.render(text, True, LIGHT_GRAY)
-        x = SCREEN_WIDTH  - surf.get_width()  - HUD_PAD
+        x = SCREEN_WIDTH - surf.get_width() - HUD_PAD
         y = SCREEN_HEIGHT - HUD_PAD - (len(lines) - i) * (surf.get_height() + 2)
         screen.blit(surf, (x, y))
 
